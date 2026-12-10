@@ -24,8 +24,8 @@ from rdkit.ML.Descriptors import MoleculeDescriptors
 # ---------------------- CONFIG (edit these paths to match your environment) ----------------------
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-MODEL_PATH = os.path.join(BASE_DIR, "Model", "rf_model.pkl")
-SCALER_PATH = os.path.join(BASE_DIR, "Model", "scaler_rf.pkl")
+MODEL_PATH = os.path.join(BASE_DIR, "Model", "@rf_model_tuned.pkl")
+SCALER_PATH = os.path.join(BASE_DIR, "Model", "@rf_scaler_tuned.pkl")
 SELECTED_FEATURES_PKL = os.path.join(BASE_DIR, "Model", "selected_features.pkl")
 MEDIANS_PKL = os.path.join(BASE_DIR, "Model", "feature_medians.pkl")
 REQUEST_TIMEOUT = 8            # network timeout seconds
